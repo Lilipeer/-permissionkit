@@ -1,0 +1,17 @@
+{
+  "modelVersion": "5.0.0",
+  "dependencies": {},
+  "execution": {
+    "analyze": "normal",
+    "daemon": true
+  },
+  "debugging": {
+    "stacktrace": false
+  },
+  "logging": {
+    "level": "info"
+  },
+  "nodeOptions": {
+    "maxOldSpaceSize": 4096
+  }
+}

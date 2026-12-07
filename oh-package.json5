@@ -1,0 +1,10 @@
+{
+  "name": "permissionkit-demo",
+  "modelVersion": "5.0.0",
+  "version": "1.0.0",
+  "description": "Demo project for @lili-peer/permissionkit",
+  "main": "",
+  "author": "Pdb team",
+  "license": "Apache-2.0",
+  "dependencies": {}
+}

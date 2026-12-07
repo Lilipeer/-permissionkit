@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "PermissionKit demo module"
+    },
+    {
+      "name": "ability_desc",
+      "value": "PermissionKit demo ability"
+    },
+    {
+      "name": "location_reason",
+      "value": "用于记录你的跑步轨迹"
+    }
+  ]
+}

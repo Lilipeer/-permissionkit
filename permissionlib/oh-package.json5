@@ -1,0 +1,18 @@
+{
+  "name": "@lili-peer/permissionkit",
+  "version": "0.1.0",
+  "description": "HarmonyOS runtime permission helper: check, request, and handle permanent denial in one call.",
+  "main": "Index.ets",
+  "types": "Index.ets",
+  "author": "Pdb team",
+  "license": "Apache-2.0",
+  "keywords": [
+    "harmonyos",
+    "permission",
+    "arkts",
+    "ohpm"
+  ],
+  "repository": "https://gitee.com/lili-peer/permissionkit.git",
+  "compatibleSdkVersion": "12",
+  "dependencies": {}
+}

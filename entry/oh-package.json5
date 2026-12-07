@@ -1,0 +1,11 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "Demo entry module",
+  "main": "",
+  "author": "Pdb team",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@lili-peer/permissionkit": "file:../permissionlib"
+  }
+}
