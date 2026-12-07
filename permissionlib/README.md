@@ -13,16 +13,22 @@
 
 ## 安装
 
-```bash
-ohpm install @lili-peer/permissionkit
+本包尚未上架 ohpm 中心仓，暂不支持 `ohpm install @lili-peer/permissionkit`。当前请克隆仓库，把 `permissionlib/` 作为本地模块引入：
+
+```json5
+// 使用方的 oh-package.json5
+"dependencies": {
+  "@lili-peer/permissionkit": "file:../permissionlib"
+}
 ```
+
+`file:` 路径相对于该 `oh-package.json5` 所在目录，按实际结构调整，然后执行 `ohpm install`。
 
 ## 使用
 
 ```ts
 import { PermissionUtil, PermissionState, PermissionResult } from '@lili-peer/permissionkit';
-import { Permissions } from '@ohos.abilityAccessCtrl';
-import common from '@ohos.app.ability.common';
+import { Permissions, common } from '@kit.AbilityKit';
 
 async startRun(): Promise<void> {
   const permissions: Array<Permissions> = [
