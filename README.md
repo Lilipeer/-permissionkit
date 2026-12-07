@@ -4,9 +4,17 @@
 
 ## 安装
 
-```bash
-ohpm install @lili-peer/permissionkit
+克隆本仓库，把 `permissionlib/` 目录作为本地模块引入。在你的工程 `entry/oh-package.json5` 里配置：
+
+```json5
+"dependencies": {
+  "@lili-peer/permissionkit": "file:../permissionlib"
+}
 ```
+
+`file:` 后面是相对于当前 `oh-package.json5` 的路径，按你的实际目录结构调整。配置后执行 `ohpm install`。
+
+> 说明：本包尚未上架 ohpm 中心仓，暂不支持 `ohpm install @lili-peer/permissionkit` 这种方式。上架后会补充。
 
 ## 快速使用
 
